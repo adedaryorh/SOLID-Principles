@@ -9,7 +9,7 @@ func main() {
 	userRepository := NewUserRepository()
 
 	user := User{
-		UserName: "Sivaprasad",
+		UserName: "adedaryorh",
 		Password: "secure_password",
 	}
 
@@ -19,7 +19,7 @@ func main() {
 	authService := NewAuthenticationService(*userRepository)
 
 	// Attempt to authenticate user
-	username := "Siva"
+	username := "adedaryorh"
 	password := "secure_password"
 
 	isAuthenticated, err := authService.AuthenticateUser(username, password)
